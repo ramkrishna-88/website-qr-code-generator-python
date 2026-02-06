@@ -37,7 +37,7 @@ The QR code can be scanned using any QR scanner to view the phone number.
 
 Install the required libraries using pip:
 
-- bash
+bash
  - pip install qrcode[pil] pillow
 
 --- 
